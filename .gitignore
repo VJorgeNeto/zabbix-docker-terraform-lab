@@ -1,0 +1,19 @@
+# Arquivo principal com senhas e segredos. NUNCA ENVIE ESTE ARQUIVO!
+terraform.tfvars
+
+# Diretório do Terraform com os providers baixados.
+# Não precisa ser versionado, pois o 'terraform init' o recria.
+.terraform/
+
+# Arquivo de lock que define as versões exatas dos providers.
+# É uma boa prática versioná-lo, mas para um projeto simples de homelab,
+# podemos ignorá-lo para evitar conflitos de plataforma. Para agora, vamos ignorar.
+.terraform.lock.hcl
+
+# Arquivos de estado do Terraform (não devem ser enviados para repositórios públicos)
+*.tfstate
+*.tfstate.*
+
+# Logs de erro do Terraform
+crash.log
+*.log
